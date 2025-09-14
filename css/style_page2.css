@@ -1,0 +1,26 @@
+@import url("style_page1.css");
+
+.img_left {
+    float: left;
+    width: 30%;
+}
+
+.img_right {
+    float: right;
+    width: 30%;
+}
+
+.p_underline_green {
+    text-decoration: underline;
+    color: rgb(30, 100, 30);
+}
+
+.p_underline{
+    text-decoration: underline;
+}
+
+span {
+    font-weight: bold;
+    font-style: italic;
+    color: red;
+}
